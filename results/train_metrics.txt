@@ -1,0 +1,14 @@
+command: python python/train_mnist.py --epochs 5 --seed 1
+epochs: 5
+seed: 1
+train_seconds: 82.655
+fp32_test_accuracy: 0.984200
+int8_golden_test_accuracy: 0.983800
+int8_golden_full_test_seconds: 53.066
+input_scale: 0.0078740157
+conv1_mult: 2071321331
+conv1_shift: 9
+conv2_mult: 1267986206
+conv2_shift: 9
+weight_count: 9064
+bias_count: 34

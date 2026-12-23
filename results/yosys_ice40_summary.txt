@@ -1,0 +1,27 @@
+command: yosys synth_ice40 -top cnn_accel_top
+Printing statistics.
+
+=== cnn_accel_top ===
+
+   Number of wires:              13976
+   Number of wire bits:          65846
+   Number of public wires:       13976
+   Number of public wire bits:   65846
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              37200
+     SB_CARRY                     4853
+     SB_DFF                        170
+     SB_DFFER                     3453
+     SB_DFFES                        7
+     SB_DFFR                       948
+     SB_DFFS                         2
+     SB_DFFSR                       58
+     SB_LUT4                     27641
+     SB_RAM40_4K                    68
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: f3ae5fb4ed, CPU: user 302.82s system 1.18s, MEM: 1326.86 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 19% 53x opt_expr (62 sec), 13% 44x opt_clean (43 sec), ...

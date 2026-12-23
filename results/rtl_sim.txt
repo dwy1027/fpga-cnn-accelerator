@@ -1,0 +1,13 @@
+command: python python/run_rtl_eval.py --images 100
+images: 100
+bit_exact_mismatches: 0
+logit_mismatches: 0
+rtl_correct: 99
+rtl_accuracy: 0.990000
+golden_correct: 99
+cycles_min: 275050
+cycles_max: 275050
+cycles_mean: 275050.000
+host_wall_seconds: 12.114
+note: cycle counts are accelerator clock cycles from the RTL cycle counter.
+note: FPGA board frequency, timing closure, and power were not measured.

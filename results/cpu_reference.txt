@@ -1,0 +1,13 @@
+command: python python/cpu_reference.py --images 1000 --warmup 20
+images: 1000
+cpu_int8_golden_correct: 980
+cpu_int8_golden_accuracy: 0.980000
+cpu_int8_golden_seconds: 5.186092
+cpu_int8_golden_ms_per_image: 5.186092
+cpu_int8_golden_images_per_second: 192.823425
+cpu_fp32_pytorch_correct: 981
+cpu_fp32_pytorch_accuracy: 0.981000
+cpu_fp32_pytorch_seconds: 0.711255
+cpu_fp32_pytorch_ms_per_image: 0.711255
+cpu_fp32_pytorch_images_per_second: 1405.964816
+note: CPU timings are wall-clock on this host for batch-1 inference.

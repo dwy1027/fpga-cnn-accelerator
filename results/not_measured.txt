@@ -1,0 +1,5 @@
+FPGA board timing: not measured
+FPGA board power: not measured
+FPGA board frequency: not measured
+reason: this environment has no FPGA board or vendor PnR flow with timing/power signoff.
+owner script: scripts/synth_yosys.sh reports Yosys resource estimates only.
