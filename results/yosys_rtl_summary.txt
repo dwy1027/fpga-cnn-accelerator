@@ -1,0 +1,223 @@
+command: yosys RTL elaboration stat (proc/opt/memory -nomap)
+Printing statistics.
+
+=== $paramod$2c9e8ca15cc174d0a66da0f4695ff8ef9d227b09\sp_ram ===
+
+   Number of wires:                 10
+   Number of wire bits:            108
+   Number of public wires:           7
+   Number of public wire bits:      78
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $mem_v2                         1
+     $mux                            3
+
+=== $paramod$4dfa961ba74b80eb47fc5e145b8ed6a618db3daa\sp_ram ===
+
+   Number of wires:                 10
+   Number of wire bits:            180
+   Number of public wires:           7
+   Number of public wire bits:     110
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $mem_v2                         1
+     $mux                            3
+
+=== $paramod$99ddcdcf526464bd0c0c50cc668270ed85ab0c76\sp_ram ===
+
+   Number of wires:                 10
+   Number of wire bits:            105
+   Number of public wires:           7
+   Number of public wire bits:      76
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $mem_v2                         1
+     $mux                            3
+
+=== $paramod$eb5c746fe884d4e61b81dd7ebd7e401f1a958f1d\sp_ram ===
+
+   Number of wires:                 10
+   Number of wire bits:            174
+   Number of public wires:           7
+   Number of public wire bits:     106
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $mem_v2                         1
+     $mux                            3
+
+=== $paramod\axi_lite_slave\ADDR_W=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                 80
+   Number of wire bits:            331
+   Number of public wires:          30
+   Number of public wire bits:     219
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 66
+     $adff                           6
+     $adffe                          9
+     $and                            6
+     $eq                             3
+     $logic_and                      5
+     $logic_not                      1
+     $mux                           18
+     $ne                             2
+     $not                            3
+     $or                             2
+     $pmux                           3
+     $reduce_and                     2
+     $reduce_bool                    5
+     $reduce_or                      1
+
+=== $paramod\systolic_array\N=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                215
+   Number of wire bits:           5380
+   Number of public wires:         215
+   Number of public wire bits:    5380
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 64
+     mac_pe                         64
+
+=== cnn_accel_top ===
+
+   Number of wires:               3104
+   Number of wire bits:          17858
+   Number of public wires:         271
+   Number of public wire bits:    4547
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3066
+     $add                           81
+     $adff                           3
+     $adffe                        175
+     $div                            4
+     $eq                          1115
+     $ge                            17
+     $gt                             3
+     $logic_and                     39
+     $logic_not                     24
+     $lt                            33
+     $mod                            4
+     $mul                           16
+     $mux                         1062
+     $ne                           166
+     $not                            1
+     $paramod$2c9e8ca15cc174d0a66da0f4695ff8ef9d227b09\sp_ram      1
+     $paramod$4dfa961ba74b80eb47fc5e145b8ed6a618db3daa\sp_ram      1
+     $paramod$99ddcdcf526464bd0c0c50cc668270ed85ab0c76\sp_ram      2
+     $paramod$eb5c746fe884d4e61b81dd7ebd7e401f1a958f1d\sp_ram      1
+     $paramod\axi_lite_slave\ADDR_W=s32'00000000000000000000000000001000      1
+     $paramod\systolic_array\N=s32'00000000000000000000000000001000      1
+     $pmux                         184
+     $reduce_and                    99
+     $reduce_bool                   14
+     $shiftx                         1
+     $sub                           17
+     requant_relu                    1
+
+=== mac_pe ===
+
+   Number of wires:                 14
+   Number of wire bits:            181
+   Number of public wires:          10
+   Number of public wire bits:      84
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  8
+     $add                            1
+     $adff                           2
+     $adffe                          1
+     $mul                            1
+     $mux                            2
+     $reduce_bool                    1
+
+=== requant_relu ===
+
+   Number of wires:                 26
+   Number of wire bits:            823
+   Number of public wires:           9
+   Number of public wire bits:     281
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 22
+     $add                            3
+     $ge                             1
+     $gt                             1
+     $logic_and                      1
+     $logic_not                      1
+     $lt                             1
+     $mul                            1
+     $mux                            6
+     $neg                            2
+     $reduce_bool                    1
+     $sshl                           1
+     $sshr                           2
+     $sub                            1
+
+=== design hierarchy ===
+
+   cnn_accel_top                     1
+     $paramod$2c9e8ca15cc174d0a66da0f4695ff8ef9d227b09\sp_ram      1
+     $paramod$4dfa961ba74b80eb47fc5e145b8ed6a618db3daa\sp_ram      1
+     $paramod$99ddcdcf526464bd0c0c50cc668270ed85ab0c76\sp_ram      2
+     $paramod$eb5c746fe884d4e61b81dd7ebd7e401f1a958f1d\sp_ram      1
+     $paramod\axi_lite_slave\ADDR_W=s32'00000000000000000000000000001000      1
+     $paramod\systolic_array\N=s32'00000000000000000000000000001000      1
+       mac_pe                       64
+     requant_relu                    1
+
+   Number of wires:               4371
+   Number of wire bits:          36648
+   Number of public wires:        1200
+   Number of public wire bits:   16249
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3678
+     $add                          148
+     $adff                         137
+     $adffe                        248
+     $and                            6
+     $div                            4
+     $eq                          1118
+     $ge                            18
+     $gt                             4
+     $logic_and                     45
+     $logic_not                     26
+     $lt                            34
+     $mem_v2                         5
+     $mod                            4
+     $mul                           81
+     $mux                         1229
+     $ne                           168
+     $neg                            2
+     $not                            4
+     $or                             2
+     $pmux                         187
+     $reduce_and                   101
+     $reduce_bool                   84
+     $reduce_or                      1
+     $shiftx                         1
+     $sshl                           1
+     $sshr                           2
+     $sub                           18
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: a446ca6c9e, CPU: user 78.19s system 0.16s, MEM: 309.05 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 51% 1x hierarchy (40 sec), 30% 2x proc_clean (23 sec), ...

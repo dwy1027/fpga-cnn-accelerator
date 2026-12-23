@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Datasets and generated model artifacts
+data/
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Simulation and synthesis build products
+build/
+obj_dir/
+*.vcd
+*.fst
+*.vvp
+*.out
+sim_build/
+*.log
+
+# Editor
+.DS_Store
+*.swp
+*~

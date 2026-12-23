@@ -1,0 +1,4 @@
+command: python python/eval_fp32.py
+images: 10000
+correct: 9842
+fp32_test_accuracy: 0.984200

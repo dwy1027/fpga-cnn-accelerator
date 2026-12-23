@@ -1,0 +1,5 @@
+command: python python/eval_golden.py --images 10000
+images: 10000
+correct: 9838
+accuracy: 0.983800
+seconds: 54.565

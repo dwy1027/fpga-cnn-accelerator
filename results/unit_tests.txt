@@ -1,0 +1,9 @@
+command: make lint test
+verilator: Verilator 5.020 2024-01-01 rev (Debian 5.020-1)
+iverilog: Icarus Verilog version 12.0 (stable)
+yosys: Yosys 0.33 (git sha1 2584903a060)
+PASS tb_mac_pe
+PASS tb_requant_relu
+PASS tb_systolic_array
+PASS tb_sp_ram
+PASS tb_axi_lite
